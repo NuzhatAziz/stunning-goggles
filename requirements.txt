@@ -1,0 +1,4 @@
+pandas
+numpy
+scikit-learn
+https://github.com/NuzhatAziz/stunning-goggles#stunning-goggles
